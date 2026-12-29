@@ -1,0 +1,114 @@
+{
+  "project": "c7w/D-OPD",
+  "project_url": "https://swanlab.cn/@c7w/D-OPD/v0/overview",
+  "runs": {
+    "justrl_qwen3_1p7b_adaptivekl": {
+      "cuid": "xzwu40tcw1by8dpuxpb2o",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/xzwu40tcw1by8dpuxpb2o/chart"
+    },
+    "justrl_qwen3_4b_kl2": {
+      "cuid": "yxetzqhwbukbkg249wkl6",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/yxetzqhwbukbkg249wkl6/chart"
+    },
+    "justrl_r1_7b_adaptivekl": {
+      "cuid": "gt2egbaop5s1pan7ifm5c",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/gt2egbaop5s1pan7ifm5c/chart"
+    },
+    "questa_qwen3_1p7b_kl0p8": {
+      "cuid": "6fxu51wdm9ha5gci8nzlz",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/6fxu51wdm9ha5gci8nzlz/chart"
+    },
+    "questa_r1_7b_kl1p5": {
+      "cuid": "htxcxm38fn9emno1b5o66",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/htxcxm38fn9emno1b5o66/chart"
+    },
+    "endpoint_opd_r1_7b_len2k": {
+      "cuid": "9ia4btlu4sujvmgl8w6b9",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/9ia4btlu4sujvmgl8w6b9/chart"
+    },
+    "stepteacher_300_r1_7b": {
+      "cuid": "v52bv9gze73fbty1c39xb",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/v52bv9gze73fbty1c39xb/chart"
+    },
+    "stepteacher_600_r1_7b": {
+      "cuid": "3p8zxfdpw3vfkpgn5mbhj",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/3p8zxfdpw3vfkpgn5mbhj/chart"
+    },
+    "stepteacher_900_r1_7b": {
+      "cuid": "mv4gnskqwxpkti36qholu",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/mv4gnskqwxpkti36qholu/chart"
+    },
+    "stepteacher_1200_r1_7b": {
+      "cuid": "4c6q99p9gvu50lohkwksd",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/4c6q99p9gvu50lohkwksd/chart"
+    },
+    "stepteacher_1500_r1_7b": {
+      "cuid": "t6o54n3qicxb3pip26uh1",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/t6o54n3qicxb3pip26uh1/chart"
+    },
+    "nonthinking_ckpt100_qwen3_4b_kl1": {
+      "cuid": "6wnjp6oujux1ratz641uz",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/6wnjp6oujux1ratz641uz/chart"
+    },
+    "seq_stage2_questa_qwen3_1p7b_kl1": {
+      "cuid": "nf1q591z20thk08q973g9",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/nf1q591z20thk08q973g9/chart"
+    },
+    "justrl_qwen3_1p7b_kl1_len512": {
+      "cuid": "in02qlj2v44t6o5r03g24",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/in02qlj2v44t6o5r03g24/chart"
+    },
+    "justrl_qwen3_1p7b_kl1_len2k": {
+      "cuid": "eii3vyog3d1vqy6z4m7zt",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/eii3vyog3d1vqy6z4m7zt/chart"
+    },
+    "justrl_qwen3_1p7b_kl1_len4k": {
+      "cuid": "941xk9h39c5larll1ukaz",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/941xk9h39c5larll1ukaz/chart"
+    },
+    "justrl_r1_7b_kl1_len512": {
+      "cuid": "5nt02qv2qz4vipeg2j05c",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/5nt02qv2qz4vipeg2j05c/chart"
+    },
+    "justrl_r1_7b_kl1_len2k": {
+      "cuid": "wfhlwoybvhwoiqazwp0tb",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/wfhlwoybvhwoiqazwp0tb/chart"
+    },
+    "justrl_r1_7b_kl1_len4k": {
+      "cuid": "asrkgg4oqnep5mvepy7gd",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/asrkgg4oqnep5mvepy7gd/chart"
+    },
+    "justrl_r1_7b_kl1p5_len2k_part1": {
+      "cuid": "f6lh8qsm528id17u4kzdn",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/f6lh8qsm528id17u4kzdn/chart"
+    },
+    "justrl_r1_7b_kl1p5_len2k_part2": {
+      "cuid": "nj4npo54km1f97hi4ww6i",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/nj4npo54km1f97hi4ww6i/chart"
+    },
+    "justrl_r1_7b_kl2_len2k": {
+      "cuid": "nh6htm7njt7qqmu9cnb10",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/nh6htm7njt7qqmu9cnb10/chart"
+    },
+    "justrl_qwen3_1p7b_kl1p5_len2k": {
+      "cuid": "c9oev1vsznxc3jr9yb4f0",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/c9oev1vsznxc3jr9yb4f0/chart"
+    },
+    "justrl_qwen3_1p7b_kl2_len2k": {
+      "cuid": "wfy9wywn25k41eh0hratd",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/wfy9wywn25k41eh0hratd/chart"
+    },
+    "questa_qwen3_1p7b_kl1_len2k": {
+      "cuid": "bmny8db3fo24ox6hlr6zp",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/bmny8db3fo24ox6hlr6zp/chart"
+    },
+    "questa_qwen3_1p7b_kl1p5_len2k": {
+      "cuid": "qjrtkidf246lndg87d4wh",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/qjrtkidf246lndg87d4wh/chart"
+    },
+    "questa_qwen3_1p7b_adaptivekl_len2k": {
+      "cuid": "fz7jm1kr5nolyznbg1s4k",
+      "url": "https://swanlab.cn/@c7w/D-OPD/runs/fz7jm1kr5nolyznbg1s4k/chart"
+    }
+  }
+}
